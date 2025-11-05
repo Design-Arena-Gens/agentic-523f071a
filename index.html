@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#5aa2ff" />
+    <title>Jay Bhole Weather AI</title>
+    <meta name="description" content="??????-???????? ???? ??: ??????, ????????, ????? ?? ??????? ?? ??? ???? (????? ???)?" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="app-header" role="banner">
+        <div class="brand">
+          <div class="brand-icon" aria-hidden="true">?????</div>
+          <h1 class="brand-title"><strong>Jay Bhole Weather AI</strong></h1>
+        </div>
+      </header>
+
+      <main class="content" role="main">
+        <section class="card search-card" aria-labelledby="search-title">
+          <h2 id="search-title" class="sr-only">??? ?????</h2>
+          <label for="city-input" class="field-label">??? ?? ???</label>
+          <div class="input-row">
+            <input id="city-input" class="text-input" type="text" inputmode="search" autocomplete="off" placeholder="???: Mumbai, Delhi, Varanasi" aria-label="??? ?? ??? ???? ????" />
+            <button id="get-weather" class="btn" type="button" aria-label="???? ?????">Get Weather</button>
+          </div>
+          <p class="helper">???: ???? ?????? ?? ??? ??? ?? ??? ??? ?????</p>
+        </section>
+
+        <section class="card result-card" aria-live="polite" aria-atomic="true">
+          <div id="status" class="status"></div>
+          <div id="result" class="result hidden">
+            <div class="location-row">
+              <div class="loc-emoji" aria-hidden="true">??</div>
+              <div class="loc-text">
+                <div id="city-name" class="city-name">?</div>
+                <div id="country-name" class="country-name">?</div>
+              </div>
+            </div>
+
+            <div class="metrics">
+              <div class="metric">
+                <div class="metric-label">??????</div>
+                <div class="metric-value"><span id="temp">?</span><span class="unit">?C</span></div>
+              </div>
+              <div class="metric">
+                <div class="metric-label">????????</div>
+                <div class="metric-value"><span id="humidity">?</span><span class="unit">%</span></div>
+              </div>
+              <div class="metric">
+                <div class="metric-label">?????</div>
+                <div class="metric-value"><span id="rain">?</span><span class="unit">%</span></div>
+              </div>
+            </div>
+
+            <div class="advice">
+              <div class="advice-title">??? ????</div>
+              <p id="advice-text">?</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer" role="contentinfo">
+        <span>???? ?????: Open?Meteo</span>
+      </footer>
+    </div>
+
+    <div class="background">
+      <div class="sky-gradient"></div>
+      <div class="cloud c1"></div>
+      <div class="cloud c2"></div>
+      <div class="cloud c3"></div>
+    </div>
+
+    <script src="/script.js" defer></script>
+  </body>
+</html>
